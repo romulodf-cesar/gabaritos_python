@@ -1,0 +1,1 @@
+print("Você só aprende a programar, programando! Dennis M. Ritchie, criador da linguagem C")
